@@ -12,7 +12,7 @@ echo -e "\n\e[1;33m[2/4] Setting up Storage Permission...\e[0m"
 termux-setup-storage
 
 echo -e "\n\e[1;33m[3/4] Installing Basic Tools & Languages...\e[0m"
-pkg install -y git curl wget zip unzip nano vim python python-pip php ruby figlet openssh nodejs clang make htop tree jq nmap termux-api proot dnsutils
+pkg install -y git curl wget zip unzip nano vim python python-pip php ruby figlet nodejs clang make htop tree jq nmap termux-api proot dnsutils
 
 echo -e "\n\e[1;33m[4/4] Installing Basic Python & Ruby Modules...\e[0m"
 pip install requests bs4 colorama
